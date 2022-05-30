@@ -7,4 +7,6 @@
 
 |3|Achyut|playing|kittur|<img src= "https://user-images.githubusercontent.com/105427779/168637458-d8f1e416-effc-4abd-b166-38e028cb7bba.jpg" width="150"        height="200">|
 
-|4|Prajwal|coding|delhi|<img src="https://user-images.githubusercontent.com/105427779/168063245-61aa6de0-5a35-4cc5-8429-507e95f15080.gif" width="150" height="280">|
+|4|Prajwal|coding|delhi|<img src= "https://user-images.githubusercontent.com/105427779/171034738-0bcd4dec-5156-483c-b474-f6f6fa7f77fb.jpg" width="150"
+height="200">|## 
+
